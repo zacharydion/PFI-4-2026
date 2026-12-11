@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Course d\'escargots</string>
+    <string name="titre_accueil">Course d\'escargots</string>
+    <string name="instruction_choix">Choisissez votre escargot. Votre choix est définitif pour toute la compétition.</string>
+    <string name="aucun_choix">Aucun escargot choisi</string>
+    <string name="votre_choix">Votre choix : %1$s</string>
+    <string name="commencer">Commencer la compétition</string>
+    <string name="desc_escargot">Escargot</string>
+
+    <string name="titre_course">Course %1$d / %2$d</string>
+    <string name="nom_piste_choix">%1$s (votre choix)</string>
+    <string name="dialog_abandon_titre">Abandonner la compétition?</string>
+    <string name="dialog_abandon_message">La compétition en cours sera perdue.</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+
+    <string name="classement_titre">Classement — course %1$d</string>
+    <string name="suffixe_elimine">(éliminé)</string>
+    <string name="suffixe_choix">(votre choix)</string>
+    <string name="msg_champion_gagne">Bravo! %1$s est le champion de la compétition!</string>
+    <string name="msg_choix_elimine">Votre escargot %1$s est éliminé. Vous avez perdu!</string>
+    <string name="terminer">Terminer</string>
+    <string name="dialog_elimine_titre">Course %1$d terminée</string>
+    <string name="dialog_elimine_message">%1$s est éliminé.\nVotre escargot %2$s est toujours en piste!</string>
+    <string name="dialog_elimine_bouton">Course suivante</string>
+
+    <string name="titre_stats">Statistiques</string>
+    <string name="stats_competitions">Compétitions : %1$d · gagnées : %2$d · perdues : %3$d</string>
+    <string name="dernier_champion">Dernier champion : %1$s</string>
+    <string name="aucun_champion">Dernier champion : aucun</string>
+    <string name="ligne_titres">%1$s : %2$d titre(s)</string>
+    <string name="reinitialiser_stats">Réinitialiser les statistiques</string>
+    <string name="dialog_reinit_titre">Réinitialiser les statistiques?</string>
+    <string name="dialog_reinit_message">Toutes les statistiques seront remises à zéro.</string>
+</resources>
